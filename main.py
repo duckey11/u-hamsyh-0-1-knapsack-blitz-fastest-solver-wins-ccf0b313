@@ -53,7 +53,7 @@ def mitm(items, W):
     right = [(0, 0)]
     for w, v in items[h:]:
         right += [(sw + w, sv + v) for sw, sv in right]
-    # Right half: sort by weight, keep prefix-max values only.
+    # Right half: sort by weight, retain prefix-max values only.
     right = sorted(p for p in right if p[0] <= W)
     bw = []
     bv = []
